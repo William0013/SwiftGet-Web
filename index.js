@@ -9,7 +9,7 @@ app.all('*', async (req, res) => {
   try {
     const response = await axios({
       method: req.method,
-      url: 'https://swiftget.app' + req.url,
+      url: 'https://jsonplaceholder.typicode.com' + req.url,
       data: req.body,
       headers: req.headers
     });
